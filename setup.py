@@ -8,7 +8,7 @@ setup(
     author_email = 'ryan.yuan@outlook.com',
     packages = ['sje'],
     install_requires = [
-        'pytest==5.0.0',
+        'pytest==9.0.3',
         'PyYAML==5.4',
         'sqlparse==0.3.0'
     ],
