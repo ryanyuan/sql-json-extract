@@ -10,7 +10,7 @@ setup(
     install_requires = [
         'pytest==9.0.3',
         'PyYAML==5.4',
-        'sqlparse==0.5.4'
+        'sqlparse==0.6.0'
     ],
     entry_points = {
         'console_scripts': [
